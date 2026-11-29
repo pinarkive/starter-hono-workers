@@ -8,7 +8,7 @@ on:
 
 jobs:
   build:
-    runs-on: ubuntu-latest
+    runs-on: [self-hosted, linux, x64, h1337]
     steps:
       - uses: actions/checkout@v7
       - uses: actions/setup-node@v7
